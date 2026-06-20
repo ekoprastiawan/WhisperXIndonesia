@@ -1,0 +1,15 @@
+.venv/
+.venv312/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+assets/
+build/
+dist/
+installer-output/
+output/
+backup/
+
+config.json
