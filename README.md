@@ -13,11 +13,14 @@ GUI desktop sederhana untuk menjalankan transkripsi audio berbasis WhisperX deng
 
 ## Prasyarat
 
-Sebelum membuat installer, pastikan hal berikut tersedia:
+Sebelum menjalankan atau membuat installer, pastikan hal berikut tersedia:
 
 - Windows
 - Python 3.12
-- dependency project sudah terpasang di virtual environment
+- virtual environment Python
+
+Untuk build installer, tambahkan:
+
 - `PyInstaller`
 - `Inno Setup 6`
 
@@ -29,10 +32,20 @@ https://jrsoftware.org/isinfo.php
 
 ## Menjalankan Project
 
-Jika ingin menjalankan project secara lokal:
+Jika ingin menjalankan project dari awal di mesin baru:
 
 ```powershell
+python -m venv .venv
+.\.venv\Scripts\activate
+python -m pip install --upgrade pip
+pip install -r requirements.txt
 python gui.py
+```
+
+Jika Anda memakai PowerShell dan aktivasi script diblokir, jalankan sementara:
+
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 ```
 
 ## Struktur Output Build
@@ -88,4 +101,3 @@ installer-output\WhisperXIndonesia-Setup.exe
 ## Lisensi
 
 Project ini menggunakan lisensi MIT. Lihat file `LICENSE`.
-
